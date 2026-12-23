@@ -1,0 +1,8 @@
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\debug\build\icu_normalizer/94a97db7d76185dc\out\icu_normalizer-94a97db7d76185dc.d: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\properties.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\provider.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\uts46.rs
+
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\debug\build\icu_normalizer/94a97db7d76185dc\out\libicu_normalizer-94a97db7d76185dc.rmeta: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\properties.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\provider.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\uts46.rs
+
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\lib.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\properties.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\provider.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer-2.4.0\src\uts46.rs:

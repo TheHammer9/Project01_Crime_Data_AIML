@@ -1,0 +1,13 @@
+[package]
+name = "bns_crime_nlp"
+version = "0.1.0"
+edition = "2021"
+description = "Extracts Bharatiya Nyaya Sanhita (BNS) 2023 statutory sections from BNS2023.pdf, scrapes 6 independent Indian news outlets, and classifies crime reports using a transparent TF-IDF/BM25 Rust NLP model."
+
+[[bin]]
+name = "bns_crime_nlp"
+path = "src/main.rs"
+
+[dependencies]
+pdf-extract = "0.12.1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "native-tls"] }

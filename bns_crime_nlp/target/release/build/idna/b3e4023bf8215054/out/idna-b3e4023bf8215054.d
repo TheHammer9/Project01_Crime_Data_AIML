@@ -1,0 +1,10 @@
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\idna/b3e4023bf8215054\out\idna-b3e4023bf8215054.d: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\idna/b3e4023bf8215054\out\libidna-b3e4023bf8215054.rlib: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\idna/b3e4023bf8215054\out\libidna-b3e4023bf8215054.rmeta: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs:

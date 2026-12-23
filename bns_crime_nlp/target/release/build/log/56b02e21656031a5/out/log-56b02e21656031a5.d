@@ -1,0 +1,10 @@
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\log/56b02e21656031a5\out\log-56b02e21656031a5.d: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\log/56b02e21656031a5\out\liblog-56b02e21656031a5.rlib: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+d:\Project 01 Data_ML_Crime\bns_crime_nlp\target\release\build\log/56b02e21656031a5\out\liblog-56b02e21656031a5.rmeta: C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs:
+C:\Users\Joydeep\ Mohanto\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs:

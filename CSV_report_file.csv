@@ -1,0 +1,610 @@
+rank,city,crime_domain,crime_description,crime_count
+1,Delhi,Fire Accident,FIREARM OFFENSE,291
+2,Delhi,Other Crime,CYBERCRIME,286
+3,Delhi,Other Crime,FRAUD,281
+4,Delhi,Violent Crime,ROBBERY,280
+5,Delhi,Other Crime,DRUG OFFENSE,278
+6,Delhi,Violent Crime,DOMESTIC VIOLENCE,275
+7,Delhi,Violent Crime,IDENTITY THEFT,272
+8,Delhi,Other Crime,HOMICIDE,270
+9,Delhi,Other Crime,KIDNAPPING,260
+10,Delhi,Other Crime,VANDALISM,256
+11,Delhi,Other Crime,BURGLARY,254
+12,Delhi,Other Crime,COUNTERFEITING,254
+13,Delhi,Violent Crime,SEXUAL ASSAULT,254
+14,Delhi,Other Crime,ILLEGAL POSSESSION,250
+15,Delhi,Violent Crime,VEHICLE - STOLEN,247
+16,Delhi,Other Crime,EXTORTION,246
+17,Delhi,Other Crime,PUBLIC INTOXICATION,246
+18,Delhi,Other Crime,SHOPLIFTING,244
+19,Delhi,Violent Crime,ASSAULT,231
+20,Delhi,Fire Accident,ARSON,227
+21,Delhi,Traffic Fatality,TRAFFIC VIOLATION,198
+22,Mumbai,Violent Crime,SEXUAL ASSAULT,243
+23,Mumbai,Other Crime,ILLEGAL POSSESSION,229
+24,Mumbai,Other Crime,FRAUD,227
+25,Mumbai,Other Crime,SHOPLIFTING,224
+26,Mumbai,Fire Accident,ARSON,221
+27,Mumbai,Other Crime,BURGLARY,217
+28,Mumbai,Violent Crime,IDENTITY THEFT,217
+29,Mumbai,Other Crime,HOMICIDE,215
+30,Mumbai,Other Crime,VANDALISM,215
+31,Mumbai,Other Crime,KIDNAPPING,214
+32,Mumbai,Other Crime,DRUG OFFENSE,212
+33,Mumbai,Violent Crime,ASSAULT,211
+34,Mumbai,Violent Crime,ROBBERY,207
+35,Mumbai,Violent Crime,DOMESTIC VIOLENCE,205
+36,Mumbai,Other Crime,CYBERCRIME,204
+37,Mumbai,Traffic Fatality,TRAFFIC VIOLATION,203
+38,Mumbai,Fire Accident,FIREARM OFFENSE,197
+39,Mumbai,Other Crime,COUNTERFEITING,195
+40,Mumbai,Other Crime,PUBLIC INTOXICATION,192
+41,Mumbai,Violent Crime,VEHICLE - STOLEN,187
+42,Mumbai,Other Crime,EXTORTION,180
+43,Bangalore,Other Crime,PUBLIC INTOXICATION,198
+44,Bangalore,Other Crime,EXTORTION,188
+45,Bangalore,Other Crime,BURGLARY,187
+46,Bangalore,Other Crime,HOMICIDE,182
+47,Bangalore,Other Crime,VANDALISM,179
+48,Bangalore,Violent Crime,IDENTITY THEFT,177
+49,Bangalore,Other Crime,COUNTERFEITING,176
+50,Bangalore,Other Crime,ILLEGAL POSSESSION,176
+51,Bangalore,Violent Crime,ASSAULT,175
+52,Bangalore,Violent Crime,DOMESTIC VIOLENCE,171
+53,Bangalore,Other Crime,DRUG OFFENSE,168
+54,Bangalore,Other Crime,KIDNAPPING,168
+55,Bangalore,Other Crime,SHOPLIFTING,167
+56,Bangalore,Violent Crime,ROBBERY,167
+57,Bangalore,Traffic Fatality,TRAFFIC VIOLATION,166
+58,Bangalore,Fire Accident,FIREARM OFFENSE,164
+59,Bangalore,Violent Crime,VEHICLE - STOLEN,162
+60,Bangalore,Violent Crime,SEXUAL ASSAULT,156
+61,Bangalore,Other Crime,CYBERCRIME,155
+62,Bangalore,Fire Accident,ARSON,154
+63,Bangalore,Other Crime,FRAUD,152
+64,Hyderabad,Violent Crime,VEHICLE - STOLEN,165
+65,Hyderabad,Violent Crime,IDENTITY THEFT,159
+66,Hyderabad,Fire Accident,ARSON,152
+67,Hyderabad,Other Crime,PUBLIC INTOXICATION,143
+68,Hyderabad,Violent Crime,DOMESTIC VIOLENCE,143
+69,Hyderabad,Other Crime,ILLEGAL POSSESSION,142
+70,Hyderabad,Other Crime,BURGLARY,140
+71,Hyderabad,Other Crime,HOMICIDE,140
+72,Hyderabad,Other Crime,CYBERCRIME,139
+73,Hyderabad,Fire Accident,FIREARM OFFENSE,138
+74,Hyderabad,Violent Crime,ROBBERY,138
+75,Hyderabad,Other Crime,COUNTERFEITING,136
+76,Hyderabad,Traffic Fatality,TRAFFIC VIOLATION,135
+77,Hyderabad,Other Crime,DRUG OFFENSE,134
+78,Hyderabad,Other Crime,VANDALISM,131
+79,Hyderabad,Violent Crime,SEXUAL ASSAULT,129
+80,Hyderabad,Other Crime,FRAUD,126
+81,Hyderabad,Other Crime,KIDNAPPING,126
+82,Hyderabad,Other Crime,EXTORTION,124
+83,Hyderabad,Violent Crime,ASSAULT,121
+84,Hyderabad,Other Crime,SHOPLIFTING,120
+85,Kolkata,Other Crime,FRAUD,144
+86,Kolkata,Other Crime,BURGLARY,136
+87,Kolkata,Other Crime,ILLEGAL POSSESSION,136
+88,Kolkata,Traffic Fatality,TRAFFIC VIOLATION,136
+89,Kolkata,Other Crime,COUNTERFEITING,128
+90,Kolkata,Other Crime,VANDALISM,128
+91,Kolkata,Violent Crime,DOMESTIC VIOLENCE,128
+92,Kolkata,Other Crime,KIDNAPPING,125
+93,Kolkata,Violent Crime,ROBBERY,125
+94,Kolkata,Violent Crime,ASSAULT,124
+95,Kolkata,Fire Accident,FIREARM OFFENSE,123
+96,Kolkata,Other Crime,PUBLIC INTOXICATION,121
+97,Kolkata,Violent Crime,SEXUAL ASSAULT,121
+98,Kolkata,Other Crime,CYBERCRIME,117
+99,Kolkata,Fire Accident,ARSON,116
+100,Kolkata,Other Crime,HOMICIDE,111
+101,Kolkata,Violent Crime,IDENTITY THEFT,109
+102,Kolkata,Other Crime,DRUG OFFENSE,104
+103,Kolkata,Other Crime,SHOPLIFTING,103
+104,Kolkata,Violent Crime,VEHICLE - STOLEN,93
+105,Kolkata,Other Crime,EXTORTION,90
+106,Chennai,Fire Accident,ARSON,138
+107,Chennai,Other Crime,HOMICIDE,138
+108,Chennai,Other Crime,KIDNAPPING,135
+109,Chennai,Other Crime,BURGLARY,134
+110,Chennai,Violent Crime,VEHICLE - STOLEN,131
+111,Chennai,Violent Crime,IDENTITY THEFT,128
+112,Chennai,Violent Crime,SEXUAL ASSAULT,126
+113,Chennai,Other Crime,VANDALISM,124
+114,Chennai,Fire Accident,FIREARM OFFENSE,122
+115,Chennai,Other Crime,EXTORTION,122
+116,Chennai,Other Crime,CYBERCRIME,117
+117,Chennai,Other Crime,SHOPLIFTING,116
+118,Chennai,Other Crime,COUNTERFEITING,115
+119,Chennai,Other Crime,FRAUD,114
+120,Chennai,Traffic Fatality,TRAFFIC VIOLATION,110
+121,Chennai,Violent Crime,ROBBERY,108
+122,Chennai,Other Crime,ILLEGAL POSSESSION,107
+123,Chennai,Other Crime,PUBLIC INTOXICATION,107
+124,Chennai,Other Crime,DRUG OFFENSE,103
+125,Chennai,Violent Crime,ASSAULT,101
+126,Chennai,Violent Crime,DOMESTIC VIOLENCE,97
+127,Pune,Other Crime,VANDALISM,131
+128,Pune,Other Crime,SHOPLIFTING,126
+129,Pune,Other Crime,BURGLARY,122
+130,Pune,Violent Crime,VEHICLE - STOLEN,118
+131,Pune,Traffic Fatality,TRAFFIC VIOLATION,110
+132,Pune,Other Crime,COUNTERFEITING,108
+133,Pune,Other Crime,CYBERCRIME,106
+134,Pune,Other Crime,EXTORTION,106
+135,Pune,Fire Accident,FIREARM OFFENSE,104
+136,Pune,Other Crime,ILLEGAL POSSESSION,104
+137,Pune,Violent Crime,SEXUAL ASSAULT,104
+138,Pune,Other Crime,FRAUD,103
+139,Pune,Other Crime,KIDNAPPING,102
+140,Pune,Other Crime,DRUG OFFENSE,100
+141,Pune,Other Crime,PUBLIC INTOXICATION,99
+142,Pune,Violent Crime,DOMESTIC VIOLENCE,99
+143,Pune,Violent Crime,ASSAULT,96
+144,Pune,Other Crime,HOMICIDE,95
+145,Pune,Fire Accident,ARSON,94
+146,Pune,Violent Crime,IDENTITY THEFT,93
+147,Pune,Violent Crime,ROBBERY,92
+148,Ahmedabad,Violent Crime,ASSAULT,104
+149,Ahmedabad,Violent Crime,DOMESTIC VIOLENCE,102
+150,Ahmedabad,Violent Crime,SEXUAL ASSAULT,101
+151,Ahmedabad,Other Crime,BURGLARY,94
+152,Ahmedabad,Violent Crime,ROBBERY,94
+153,Ahmedabad,Other Crime,ILLEGAL POSSESSION,89
+154,Ahmedabad,Fire Accident,FIREARM OFFENSE,88
+155,Ahmedabad,Other Crime,CYBERCRIME,87
+156,Ahmedabad,Other Crime,KIDNAPPING,86
+157,Ahmedabad,Other Crime,FRAUD,85
+158,Ahmedabad,Other Crime,SHOPLIFTING,85
+159,Ahmedabad,Other Crime,COUNTERFEITING,84
+160,Ahmedabad,Other Crime,EXTORTION,83
+161,Ahmedabad,Violent Crime,IDENTITY THEFT,83
+162,Ahmedabad,Other Crime,DRUG OFFENSE,82
+163,Ahmedabad,Other Crime,PUBLIC INTOXICATION,82
+164,Ahmedabad,Traffic Fatality,TRAFFIC VIOLATION,81
+165,Ahmedabad,Fire Accident,ARSON,80
+166,Ahmedabad,Other Crime,HOMICIDE,76
+167,Ahmedabad,Other Crime,VANDALISM,76
+168,Ahmedabad,Violent Crime,VEHICLE - STOLEN,75
+169,Jaipur,Other Crime,COUNTERFEITING,87
+170,Jaipur,Other Crime,FRAUD,81
+171,Jaipur,Violent Crime,SEXUAL ASSAULT,79
+172,Jaipur,Traffic Fatality,TRAFFIC VIOLATION,78
+173,Jaipur,Violent Crime,IDENTITY THEFT,78
+174,Jaipur,Other Crime,CYBERCRIME,76
+175,Jaipur,Other Crime,VANDALISM,76
+176,Jaipur,Other Crime,EXTORTION,75
+177,Jaipur,Other Crime,DRUG OFFENSE,74
+178,Jaipur,Other Crime,ILLEGAL POSSESSION,72
+179,Jaipur,Fire Accident,FIREARM OFFENSE,71
+180,Jaipur,Violent Crime,ROBBERY,69
+181,Jaipur,Violent Crime,DOMESTIC VIOLENCE,68
+182,Jaipur,Other Crime,HOMICIDE,66
+183,Jaipur,Other Crime,KIDNAPPING,66
+184,Jaipur,Other Crime,PUBLIC INTOXICATION,64
+185,Jaipur,Violent Crime,ASSAULT,63
+186,Jaipur,Other Crime,BURGLARY,62
+187,Jaipur,Fire Accident,ARSON,61
+188,Jaipur,Other Crime,SHOPLIFTING,58
+189,Jaipur,Violent Crime,VEHICLE - STOLEN,55
+190,Lucknow,Traffic Fatality,TRAFFIC VIOLATION,83
+191,Lucknow,Other Crime,HOMICIDE,80
+192,Lucknow,Other Crime,PUBLIC INTOXICATION,79
+193,Lucknow,Other Crime,VANDALISM,77
+194,Lucknow,Other Crime,EXTORTION,75
+195,Lucknow,Fire Accident,FIREARM OFFENSE,74
+196,Lucknow,Fire Accident,ARSON,72
+197,Lucknow,Violent Crime,ROBBERY,72
+198,Lucknow,Violent Crime,ASSAULT,71
+199,Lucknow,Other Crime,KIDNAPPING,70
+200,Lucknow,Other Crime,SHOPLIFTING,69
+201,Lucknow,Other Crime,DRUG OFFENSE,68
+202,Lucknow,Violent Crime,DOMESTIC VIOLENCE,67
+203,Lucknow,Other Crime,BURGLARY,66
+204,Lucknow,Other Crime,FRAUD,66
+205,Lucknow,Violent Crime,SEXUAL ASSAULT,65
+206,Lucknow,Violent Crime,IDENTITY THEFT,63
+207,Lucknow,Other Crime,CYBERCRIME,62
+208,Lucknow,Violent Crime,VEHICLE - STOLEN,62
+209,Lucknow,Other Crime,ILLEGAL POSSESSION,58
+210,Lucknow,Other Crime,COUNTERFEITING,57
+211,Kanpur,Other Crime,VANDALISM,68
+212,Kanpur,Other Crime,COUNTERFEITING,64
+213,Kanpur,Other Crime,KIDNAPPING,63
+214,Kanpur,Violent Crime,VEHICLE - STOLEN,61
+215,Kanpur,Other Crime,PUBLIC INTOXICATION,58
+216,Kanpur,Violent Crime,ASSAULT,58
+217,Kanpur,Fire Accident,ARSON,57
+218,Kanpur,Other Crime,FRAUD,56
+219,Kanpur,Other Crime,ILLEGAL POSSESSION,56
+220,Kanpur,Other Crime,DRUG OFFENSE,53
+221,Kanpur,Other Crime,SHOPLIFTING,53
+222,Kanpur,Violent Crime,IDENTITY THEFT,53
+223,Kanpur,Other Crime,BURGLARY,52
+224,Kanpur,Other Crime,EXTORTION,52
+225,Kanpur,Violent Crime,DOMESTIC VIOLENCE,50
+226,Kanpur,Violent Crime,ROBBERY,48
+227,Kanpur,Traffic Fatality,TRAFFIC VIOLATION,47
+228,Kanpur,Other Crime,HOMICIDE,46
+229,Kanpur,Fire Accident,FIREARM OFFENSE,40
+230,Kanpur,Violent Crime,SEXUAL ASSAULT,39
+231,Kanpur,Other Crime,CYBERCRIME,38
+232,Surat,Traffic Fatality,TRAFFIC VIOLATION,72
+233,Surat,Other Crime,VANDALISM,64
+234,Surat,Other Crime,EXTORTION,63
+235,Surat,Other Crime,CYBERCRIME,62
+236,Surat,Other Crime,FRAUD,59
+237,Surat,Violent Crime,DOMESTIC VIOLENCE,59
+238,Surat,Other Crime,PUBLIC INTOXICATION,54
+239,Surat,Violent Crime,ASSAULT,54
+240,Surat,Other Crime,COUNTERFEITING,53
+241,Surat,Other Crime,DRUG OFFENSE,53
+242,Surat,Violent Crime,ROBBERY,52
+243,Surat,Violent Crime,IDENTITY THEFT,51
+244,Surat,Other Crime,HOMICIDE,49
+245,Surat,Fire Accident,FIREARM OFFENSE,48
+246,Surat,Other Crime,ILLEGAL POSSESSION,48
+247,Surat,Other Crime,SHOPLIFTING,48
+248,Surat,Violent Crime,SEXUAL ASSAULT,48
+249,Surat,Other Crime,BURGLARY,47
+250,Surat,Fire Accident,ARSON,44
+251,Surat,Violent Crime,VEHICLE - STOLEN,42
+252,Surat,Other Crime,KIDNAPPING,41
+253,Nagpur,Violent Crime,ASSAULT,61
+254,Nagpur,Other Crime,SHOPLIFTING,59
+255,Nagpur,Other Crime,BURGLARY,58
+256,Nagpur,Other Crime,EXTORTION,56
+257,Nagpur,Traffic Fatality,TRAFFIC VIOLATION,56
+258,Nagpur,Fire Accident,ARSON,55
+259,Nagpur,Violent Crime,VEHICLE - STOLEN,55
+260,Nagpur,Violent Crime,DOMESTIC VIOLENCE,54
+261,Nagpur,Other Crime,DRUG OFFENSE,53
+262,Nagpur,Other Crime,HOMICIDE,51
+263,Nagpur,Other Crime,VANDALISM,51
+264,Nagpur,Other Crime,CYBERCRIME,50
+265,Nagpur,Other Crime,ILLEGAL POSSESSION,50
+266,Nagpur,Fire Accident,FIREARM OFFENSE,48
+267,Nagpur,Other Crime,PUBLIC INTOXICATION,48
+268,Nagpur,Violent Crime,ROBBERY,48
+269,Nagpur,Other Crime,COUNTERFEITING,44
+270,Nagpur,Other Crime,FRAUD,44
+271,Nagpur,Violent Crime,SEXUAL ASSAULT,41
+272,Nagpur,Violent Crime,IDENTITY THEFT,38
+273,Nagpur,Other Crime,KIDNAPPING,33
+274,Agra,Violent Crime,ASSAULT,47
+275,Agra,Fire Accident,ARSON,43
+276,Agra,Other Crime,PUBLIC INTOXICATION,43
+277,Agra,Fire Accident,FIREARM OFFENSE,40
+278,Agra,Other Crime,COUNTERFEITING,40
+279,Agra,Violent Crime,ROBBERY,40
+280,Agra,Other Crime,EXTORTION,39
+281,Agra,Other Crime,KIDNAPPING,38
+282,Agra,Violent Crime,DOMESTIC VIOLENCE,38
+283,Agra,Other Crime,SHOPLIFTING,37
+284,Agra,Violent Crime,IDENTITY THEFT,37
+285,Agra,Violent Crime,VEHICLE - STOLEN,36
+286,Agra,Other Crime,FRAUD,33
+287,Agra,Other Crime,VANDALISM,33
+288,Agra,Traffic Fatality,TRAFFIC VIOLATION,33
+289,Agra,Other Crime,BURGLARY,32
+290,Agra,Other Crime,CYBERCRIME,32
+291,Agra,Other Crime,HOMICIDE,32
+292,Agra,Other Crime,DRUG OFFENSE,31
+293,Agra,Other Crime,ILLEGAL POSSESSION,30
+294,Agra,Violent Crime,SEXUAL ASSAULT,30
+295,Ludhiana,Other Crime,FRAUD,55
+296,Ludhiana,Violent Crime,SEXUAL ASSAULT,44
+297,Ludhiana,Fire Accident,ARSON,42
+298,Ludhiana,Other Crime,SHOPLIFTING,42
+299,Ludhiana,Other Crime,BURGLARY,40
+300,Ludhiana,Other Crime,EXTORTION,40
+301,Ludhiana,Other Crime,HOMICIDE,40
+302,Ludhiana,Fire Accident,FIREARM OFFENSE,38
+303,Ludhiana,Other Crime,ILLEGAL POSSESSION,38
+304,Ludhiana,Violent Crime,ROBBERY,38
+305,Ludhiana,Violent Crime,ASSAULT,37
+306,Ludhiana,Other Crime,VANDALISM,36
+307,Ludhiana,Violent Crime,VEHICLE - STOLEN,35
+308,Ludhiana,Other Crime,KIDNAPPING,34
+309,Ludhiana,Traffic Fatality,TRAFFIC VIOLATION,33
+310,Ludhiana,Other Crime,DRUG OFFENSE,32
+311,Ludhiana,Violent Crime,IDENTITY THEFT,32
+312,Ludhiana,Other Crime,CYBERCRIME,28
+313,Ludhiana,Violent Crime,DOMESTIC VIOLENCE,28
+314,Ludhiana,Other Crime,COUNTERFEITING,25
+315,Ludhiana,Other Crime,PUBLIC INTOXICATION,24
+316,Visakhapatnam,Traffic Fatality,TRAFFIC VIOLATION,45
+317,Visakhapatnam,Other Crime,FRAUD,44
+318,Visakhapatnam,Other Crime,DRUG OFFENSE,42
+319,Visakhapatnam,Other Crime,VANDALISM,42
+320,Visakhapatnam,Fire Accident,FIREARM OFFENSE,40
+321,Visakhapatnam,Fire Accident,ARSON,39
+322,Visakhapatnam,Other Crime,CYBERCRIME,39
+323,Visakhapatnam,Violent Crime,IDENTITY THEFT,38
+324,Visakhapatnam,Violent Crime,DOMESTIC VIOLENCE,35
+325,Visakhapatnam,Violent Crime,SEXUAL ASSAULT,35
+326,Visakhapatnam,Violent Crime,VEHICLE - STOLEN,35
+327,Visakhapatnam,Violent Crime,ASSAULT,34
+328,Visakhapatnam,Other Crime,ILLEGAL POSSESSION,33
+329,Visakhapatnam,Other Crime,BURGLARY,32
+330,Visakhapatnam,Other Crime,HOMICIDE,31
+331,Visakhapatnam,Other Crime,KIDNAPPING,31
+332,Visakhapatnam,Violent Crime,ROBBERY,30
+333,Visakhapatnam,Other Crime,EXTORTION,29
+334,Visakhapatnam,Other Crime,SHOPLIFTING,27
+335,Visakhapatnam,Other Crime,PUBLIC INTOXICATION,26
+336,Visakhapatnam,Other Crime,COUNTERFEITING,21
+337,Thane,Other Crime,CYBERCRIME,47
+338,Thane,Other Crime,BURGLARY,45
+339,Thane,Violent Crime,ROBBERY,41
+340,Thane,Violent Crime,VEHICLE - STOLEN,40
+341,Thane,Other Crime,COUNTERFEITING,38
+342,Thane,Other Crime,KIDNAPPING,37
+343,Thane,Other Crime,HOMICIDE,35
+344,Thane,Violent Crime,SEXUAL ASSAULT,35
+345,Thane,Other Crime,SHOPLIFTING,34
+346,Thane,Other Crime,DRUG OFFENSE,33
+347,Thane,Other Crime,PUBLIC INTOXICATION,32
+348,Thane,Violent Crime,DOMESTIC VIOLENCE,32
+349,Thane,Other Crime,EXTORTION,31
+350,Thane,Fire Accident,FIREARM OFFENSE,29
+351,Thane,Other Crime,FRAUD,29
+352,Thane,Other Crime,VANDALISM,29
+353,Thane,Traffic Fatality,TRAFFIC VIOLATION,29
+354,Thane,Violent Crime,IDENTITY THEFT,29
+355,Thane,Violent Crime,ASSAULT,28
+356,Thane,Other Crime,ILLEGAL POSSESSION,27
+357,Thane,Fire Accident,ARSON,26
+358,Ghaziabad,Traffic Fatality,TRAFFIC VIOLATION,42
+359,Ghaziabad,Violent Crime,ROBBERY,41
+360,Ghaziabad,Other Crime,DRUG OFFENSE,40
+361,Ghaziabad,Other Crime,PUBLIC INTOXICATION,40
+362,Ghaziabad,Violent Crime,DOMESTIC VIOLENCE,40
+363,Ghaziabad,Other Crime,BURGLARY,37
+364,Ghaziabad,Other Crime,KIDNAPPING,36
+365,Ghaziabad,Fire Accident,ARSON,35
+366,Ghaziabad,Other Crime,FRAUD,34
+367,Ghaziabad,Other Crime,ILLEGAL POSSESSION,33
+368,Ghaziabad,Violent Crime,IDENTITY THEFT,33
+369,Ghaziabad,Violent Crime,SEXUAL ASSAULT,33
+370,Ghaziabad,Other Crime,COUNTERFEITING,32
+371,Ghaziabad,Other Crime,EXTORTION,32
+372,Ghaziabad,Other Crime,VANDALISM,31
+373,Ghaziabad,Violent Crime,ASSAULT,30
+374,Ghaziabad,Violent Crime,VEHICLE - STOLEN,29
+375,Ghaziabad,Other Crime,HOMICIDE,28
+376,Ghaziabad,Other Crime,CYBERCRIME,27
+377,Ghaziabad,Other Crime,SHOPLIFTING,27
+378,Ghaziabad,Fire Accident,FIREARM OFFENSE,24
+379,Indore,Fire Accident,FIREARM OFFENSE,45
+380,Indore,Violent Crime,ROBBERY,41
+381,Indore,Other Crime,EXTORTION,39
+382,Indore,Violent Crime,ASSAULT,39
+383,Indore,Violent Crime,VEHICLE - STOLEN,37
+384,Indore,Other Crime,CYBERCRIME,34
+385,Indore,Other Crime,DRUG OFFENSE,34
+386,Indore,Other Crime,HOMICIDE,34
+387,Indore,Violent Crime,IDENTITY THEFT,34
+388,Indore,Other Crime,FRAUD,33
+389,Indore,Violent Crime,DOMESTIC VIOLENCE,33
+390,Indore,Other Crime,COUNTERFEITING,32
+391,Indore,Traffic Fatality,TRAFFIC VIOLATION,32
+392,Indore,Other Crime,BURGLARY,31
+393,Indore,Other Crime,KIDNAPPING,30
+394,Indore,Other Crime,SHOPLIFTING,30
+395,Indore,Violent Crime,SEXUAL ASSAULT,30
+396,Indore,Other Crime,ILLEGAL POSSESSION,29
+397,Indore,Fire Accident,ARSON,28
+398,Indore,Other Crime,VANDALISM,28
+399,Indore,Other Crime,PUBLIC INTOXICATION,26
+400,Patna,Violent Crime,SEXUAL ASSAULT,43
+401,Patna,Violent Crime,DOMESTIC VIOLENCE,41
+402,Patna,Other Crime,CYBERCRIME,38
+403,Patna,Other Crime,PUBLIC INTOXICATION,37
+404,Patna,Other Crime,VANDALISM,37
+405,Patna,Other Crime,SHOPLIFTING,36
+406,Patna,Violent Crime,IDENTITY THEFT,36
+407,Patna,Fire Accident,FIREARM OFFENSE,34
+408,Patna,Other Crime,BURGLARY,34
+409,Patna,Other Crime,EXTORTION,34
+410,Patna,Violent Crime,ASSAULT,34
+411,Patna,Fire Accident,ARSON,33
+412,Patna,Other Crime,FRAUD,33
+413,Patna,Violent Crime,ROBBERY,33
+414,Patna,Other Crime,ILLEGAL POSSESSION,30
+415,Patna,Other Crime,KIDNAPPING,30
+416,Patna,Traffic Fatality,TRAFFIC VIOLATION,30
+417,Patna,Other Crime,DRUG OFFENSE,29
+418,Patna,Violent Crime,VEHICLE - STOLEN,29
+419,Patna,Other Crime,COUNTERFEITING,24
+420,Patna,Other Crime,HOMICIDE,20
+421,Bhopal,Violent Crime,ASSAULT,43
+422,Bhopal,Other Crime,KIDNAPPING,42
+423,Bhopal,Other Crime,PUBLIC INTOXICATION,41
+424,Bhopal,Fire Accident,ARSON,38
+425,Bhopal,Other Crime,FRAUD,38
+426,Bhopal,Other Crime,HOMICIDE,35
+427,Bhopal,Other Crime,SHOPLIFTING,35
+428,Bhopal,Violent Crime,IDENTITY THEFT,35
+429,Bhopal,Violent Crime,DOMESTIC VIOLENCE,34
+430,Bhopal,Other Crime,ILLEGAL POSSESSION,33
+431,Bhopal,Other Crime,VANDALISM,33
+432,Bhopal,Other Crime,CYBERCRIME,31
+433,Bhopal,Traffic Fatality,TRAFFIC VIOLATION,31
+434,Bhopal,Other Crime,DRUG OFFENSE,30
+435,Bhopal,Other Crime,COUNTERFEITING,29
+436,Bhopal,Violent Crime,VEHICLE - STOLEN,29
+437,Bhopal,Fire Accident,FIREARM OFFENSE,28
+438,Bhopal,Violent Crime,ROBBERY,28
+439,Bhopal,Violent Crime,SEXUAL ASSAULT,28
+440,Bhopal,Other Crime,EXTORTION,26
+441,Bhopal,Other Crime,BURGLARY,23
+442,Meerut,Violent Crime,DOMESTIC VIOLENCE,26
+443,Meerut,Fire Accident,FIREARM OFFENSE,24
+444,Meerut,Other Crime,BURGLARY,24
+445,Meerut,Violent Crime,SEXUAL ASSAULT,24
+446,Meerut,Other Crime,KIDNAPPING,22
+447,Meerut,Traffic Fatality,TRAFFIC VIOLATION,22
+448,Meerut,Violent Crime,ROBBERY,22
+449,Meerut,Fire Accident,ARSON,20
+450,Meerut,Other Crime,HOMICIDE,20
+451,Meerut,Violent Crime,ASSAULT,20
+452,Meerut,Other Crime,DRUG OFFENSE,19
+453,Meerut,Other Crime,COUNTERFEITING,18
+454,Meerut,Other Crime,PUBLIC INTOXICATION,18
+455,Meerut,Other Crime,CYBERCRIME,17
+456,Meerut,Violent Crime,VEHICLE - STOLEN,17
+457,Meerut,Other Crime,EXTORTION,15
+458,Meerut,Other Crime,FRAUD,15
+459,Meerut,Other Crime,ILLEGAL POSSESSION,14
+460,Meerut,Violent Crime,IDENTITY THEFT,14
+461,Meerut,Other Crime,VANDALISM,13
+462,Meerut,Other Crime,SHOPLIFTING,11
+463,Srinagar,Violent Crime,VEHICLE - STOLEN,24
+464,Srinagar,Other Crime,PUBLIC INTOXICATION,22
+465,Srinagar,Traffic Fatality,TRAFFIC VIOLATION,22
+466,Srinagar,Other Crime,BURGLARY,20
+467,Srinagar,Other Crime,DRUG OFFENSE,20
+468,Srinagar,Fire Accident,ARSON,19
+469,Srinagar,Other Crime,COUNTERFEITING,19
+470,Srinagar,Other Crime,EXTORTION,19
+471,Srinagar,Other Crime,FRAUD,19
+472,Srinagar,Fire Accident,FIREARM OFFENSE,18
+473,Srinagar,Other Crime,KIDNAPPING,18
+474,Srinagar,Other Crime,SHOPLIFTING,18
+475,Srinagar,Violent Crime,IDENTITY THEFT,18
+476,Srinagar,Violent Crime,ASSAULT,17
+477,Srinagar,Violent Crime,ROBBERY,17
+478,Srinagar,Other Crime,HOMICIDE,16
+479,Srinagar,Other Crime,CYBERCRIME,15
+480,Srinagar,Other Crime,ILLEGAL POSSESSION,14
+481,Srinagar,Other Crime,VANDALISM,13
+482,Srinagar,Violent Crime,SEXUAL ASSAULT,12
+483,Srinagar,Violent Crime,DOMESTIC VIOLENCE,11
+484,Nashik,Violent Crime,ASSAULT,24
+485,Nashik,Other Crime,CYBERCRIME,23
+486,Nashik,Violent Crime,SEXUAL ASSAULT,23
+487,Nashik,Fire Accident,ARSON,22
+488,Nashik,Other Crime,KIDNAPPING,21
+489,Nashik,Fire Accident,FIREARM OFFENSE,20
+490,Nashik,Other Crime,EXTORTION,19
+491,Nashik,Violent Crime,VEHICLE - STOLEN,19
+492,Nashik,Other Crime,BURGLARY,18
+493,Nashik,Other Crime,HOMICIDE,18
+494,Nashik,Other Crime,COUNTERFEITING,17
+495,Nashik,Other Crime,DRUG OFFENSE,17
+496,Nashik,Other Crime,ILLEGAL POSSESSION,16
+497,Nashik,Other Crime,VANDALISM,15
+498,Nashik,Traffic Fatality,TRAFFIC VIOLATION,15
+499,Nashik,Other Crime,FRAUD,14
+500,Nashik,Other Crime,PUBLIC INTOXICATION,14
+501,Nashik,Violent Crime,IDENTITY THEFT,14
+502,Nashik,Violent Crime,DOMESTIC VIOLENCE,13
+503,Nashik,Violent Crime,ROBBERY,13
+504,Nashik,Other Crime,SHOPLIFTING,11
+505,Vasai,Other Crime,COUNTERFEITING,22
+506,Vasai,Other Crime,EXTORTION,22
+507,Vasai,Other Crime,DRUG OFFENSE,21
+508,Vasai,Traffic Fatality,TRAFFIC VIOLATION,21
+509,Vasai,Violent Crime,ASSAULT,20
+510,Vasai,Violent Crime,SEXUAL ASSAULT,20
+511,Vasai,Other Crime,HOMICIDE,19
+512,Vasai,Violent Crime,IDENTITY THEFT,19
+513,Vasai,Other Crime,PUBLIC INTOXICATION,18
+514,Vasai,Fire Accident,FIREARM OFFENSE,17
+515,Vasai,Other Crime,FRAUD,17
+516,Vasai,Other Crime,KIDNAPPING,17
+517,Vasai,Other Crime,VANDALISM,16
+518,Vasai,Violent Crime,VEHICLE - STOLEN,16
+519,Vasai,Other Crime,BURGLARY,15
+520,Vasai,Violent Crime,DOMESTIC VIOLENCE,15
+521,Vasai,Violent Crime,ROBBERY,15
+522,Vasai,Fire Accident,ARSON,14
+523,Vasai,Other Crime,ILLEGAL POSSESSION,14
+524,Vasai,Other Crime,SHOPLIFTING,14
+525,Vasai,Other Crime,CYBERCRIME,10
+526,Kalyan,Traffic Fatality,TRAFFIC VIOLATION,30
+527,Kalyan,Other Crime,PUBLIC INTOXICATION,26
+528,Kalyan,Violent Crime,ASSAULT,20
+529,Kalyan,Other Crime,DRUG OFFENSE,19
+530,Kalyan,Other Crime,EXTORTION,19
+531,Kalyan,Other Crime,FRAUD,19
+532,Kalyan,Other Crime,SHOPLIFTING,18
+533,Kalyan,Other Crime,VANDALISM,18
+534,Kalyan,Other Crime,ILLEGAL POSSESSION,17
+535,Kalyan,Violent Crime,SEXUAL ASSAULT,17
+536,Kalyan,Other Crime,COUNTERFEITING,16
+537,Kalyan,Other Crime,HOMICIDE,16
+538,Kalyan,Violent Crime,VEHICLE - STOLEN,16
+539,Kalyan,Other Crime,CYBERCRIME,15
+540,Kalyan,Other Crime,BURGLARY,14
+541,Kalyan,Other Crime,KIDNAPPING,14
+542,Kalyan,Violent Crime,ROBBERY,14
+543,Kalyan,Fire Accident,ARSON,13
+544,Kalyan,Fire Accident,FIREARM OFFENSE,13
+545,Kalyan,Violent Crime,DOMESTIC VIOLENCE,11
+546,Kalyan,Violent Crime,IDENTITY THEFT,10
+547,Varanasi,Fire Accident,ARSON,23
+548,Varanasi,Other Crime,KIDNAPPING,22
+549,Varanasi,Other Crime,BURGLARY,21
+550,Varanasi,Fire Accident,FIREARM OFFENSE,20
+551,Varanasi,Violent Crime,DOMESTIC VIOLENCE,19
+552,Varanasi,Violent Crime,ROBBERY,19
+553,Varanasi,Other Crime,SHOPLIFTING,18
+554,Varanasi,Other Crime,VANDALISM,18
+555,Varanasi,Traffic Fatality,TRAFFIC VIOLATION,18
+556,Varanasi,Other Crime,COUNTERFEITING,17
+557,Varanasi,Other Crime,PUBLIC INTOXICATION,17
+558,Varanasi,Other Crime,EXTORTION,16
+559,Varanasi,Other Crime,ILLEGAL POSSESSION,16
+560,Varanasi,Violent Crime,ASSAULT,16
+561,Varanasi,Other Crime,CYBERCRIME,15
+562,Varanasi,Other Crime,DRUG OFFENSE,15
+563,Varanasi,Other Crime,FRAUD,15
+564,Varanasi,Violent Crime,VEHICLE - STOLEN,15
+565,Varanasi,Other Crime,HOMICIDE,13
+566,Varanasi,Violent Crime,IDENTITY THEFT,13
+567,Varanasi,Violent Crime,SEXUAL ASSAULT,9
+568,Faridabad,Violent Crime,ASSAULT,25
+569,Faridabad,Violent Crime,IDENTITY THEFT,25
+570,Faridabad,Other Crime,VANDALISM,22
+571,Faridabad,Other Crime,KIDNAPPING,21
+572,Faridabad,Violent Crime,DOMESTIC VIOLENCE,20
+573,Faridabad,Fire Accident,ARSON,19
+574,Faridabad,Other Crime,ILLEGAL POSSESSION,18
+575,Faridabad,Other Crime,PUBLIC INTOXICATION,18
+576,Faridabad,Traffic Fatality,TRAFFIC VIOLATION,18
+577,Faridabad,Violent Crime,ROBBERY,18
+578,Faridabad,Fire Accident,FIREARM OFFENSE,17
+579,Faridabad,Other Crime,SHOPLIFTING,16
+580,Faridabad,Other Crime,HOMICIDE,15
+581,Faridabad,Other Crime,COUNTERFEITING,14
+582,Faridabad,Violent Crime,SEXUAL ASSAULT,14
+583,Faridabad,Violent Crime,VEHICLE - STOLEN,14
+584,Faridabad,Other Crime,CYBERCRIME,13
+585,Faridabad,Other Crime,EXTORTION,13
+586,Faridabad,Other Crime,DRUG OFFENSE,12
+587,Faridabad,Other Crime,BURGLARY,11
+588,Faridabad,Other Crime,FRAUD,11
+589,Rajkot,Other Crime,EXTORTION,20
+590,Rajkot,Other Crime,PUBLIC INTOXICATION,19
+591,Rajkot,Traffic Fatality,TRAFFIC VIOLATION,19
+592,Rajkot,Other Crime,FRAUD,18
+593,Rajkot,Other Crime,HOMICIDE,18
+594,Rajkot,Other Crime,KIDNAPPING,18
+595,Rajkot,Violent Crime,DOMESTIC VIOLENCE,18
+596,Rajkot,Violent Crime,ROBBERY,18
+597,Rajkot,Violent Crime,VEHICLE - STOLEN,18
+598,Rajkot,Fire Accident,FIREARM OFFENSE,16
+599,Rajkot,Other Crime,CYBERCRIME,16
+600,Rajkot,Other Crime,ILLEGAL POSSESSION,16
+601,Rajkot,Other Crime,VANDALISM,15
+602,Rajkot,Other Crime,BURGLARY,14
+603,Rajkot,Other Crime,DRUG OFFENSE,14
+604,Rajkot,Violent Crime,SEXUAL ASSAULT,14
+605,Rajkot,Other Crime,SHOPLIFTING,13
+606,Rajkot,Violent Crime,ASSAULT,11
+607,Rajkot,Violent Crime,IDENTITY THEFT,10
+608,Rajkot,Fire Accident,ARSON,9
+609,Rajkot,Other Crime,COUNTERFEITING,6

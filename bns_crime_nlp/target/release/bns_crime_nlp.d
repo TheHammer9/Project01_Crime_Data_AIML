@@ -1,0 +1,1 @@
+d:\Project\ 01\ Data_ML_Crime\bns_crime_nlp\target\release\bns_crime_nlp.exe: d:\Project\ 01\ Data_ML_Crime\bns_crime_nlp\src\bns.rs d:\Project\ 01\ Data_ML_Crime\bns_crime_nlp\src\main.rs d:\Project\ 01\ Data_ML_Crime\bns_crime_nlp\src\nlp.rs d:\Project\ 01\ Data_ML_Crime\bns_crime_nlp\src\scraper.rs
